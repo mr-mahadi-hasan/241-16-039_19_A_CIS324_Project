@@ -1,0 +1,26 @@
+{
+  "toyota corolla": {
+    "file": "toyota-corolla.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/2020_Toyota_Corolla_SE_2.0L_sedan%2C_12.28.19.jpg/960px-2020_Toyota_Corolla_SE_2.0L_sedan%2C_12.28.19.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2020_Toyota_Corolla_SE_2.0L_sedan%2C_12.28.19.jpg",
+    "author": "Ghostofakina"
+  },
+  "honda vezel": {
+    "file": "honda-vezel.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Honda_VEZEL_e-HEV_PLaY_%286AA-RV5%29_front.jpg/960px-Honda_VEZEL_e-HEV_PLaY_%286AA-RV5%29_front.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Honda_VEZEL_e-HEV_PLaY_%286AA-RV5%29_front.jpg",
+    "author": "Tokumeigakarinoaoshima"
+  },
+  "toyota hiace": {
+    "file": "toyota-hiace.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/2019_Toyota_HiAce_%28front%29.jpg/960px-2019_Toyota_HiAce_%28front%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2019_Toyota_HiAce_%28front%29.jpg",
+    "author": "User 3204"
+  },
+  "suzuki swift": {
+    "file": "suzuki-swift.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/2018_Suzuki_Swift_SZ5_Boosterjet_SHVS_1.0_Front.jpg/960px-2018_Suzuki_Swift_SZ5_Boosterjet_SHVS_1.0_Front.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_Suzuki_Swift_SZ5_Boosterjet_SHVS_1.0_Front.jpg",
+    "author": "Vauxford"
+  }
+}
